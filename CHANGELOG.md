@@ -13,6 +13,34 @@ They must always increase and are only for the updater: people never see them.
 The history from before Rovex (Orbit) is archived in docs/orbit-changelog-archive.md.
 -->
 
+## Simple mode, Play all and emojis
+_0.3.1 · 2026-11-28_
+
+### New
+- **Play all**: Home's Play ▾ and the who-plays menu start every account that can play at once. With two or more screens you can pick which one the windows go to.
+- **Your cursor in the Windows tab**: the preview of the Roblox window under your mouse shows the cursor, so you can follow what you're doing on another screen.
+- **Simple mode**: Rovex can show only what most people need for a main account and one or two more. The first start asks how many accounts you'll use; change it anytime in Settings › Launching. It only hides things: your settings keep working, anything you already use stays shown, and Search settings still finds everything.
+- **Emoji and description for each account**: pick an emoji, paste any, or use your own picture or GIF, and make it bounce, wiggle, spin, pulse or float. It shows next to the name, and the description's first line under it (your notes became the description). It all stays in Rovex, goes along in backups and hides in streamer mode. Edit an account (the pencil) to set it.
+- **Loading screen** (Settings › Appearance, off by default): a small Rovex window shows the game and which accounts are opening, with Rovex's look or your own picture or GIF. It never takes the focus, stays behind Roblox and fullscreen games, and changes nothing in Roblox.
+- **Hide the overlay in one click**: point at the small card and press the eye, or use the one at the top of the open panel. Your overlay shortcut brings it back.
+
+### Changed
+- **Music on the small overlay card**: while something plays, it shows the cover, the song and the artist first, with your account and game below. Want the account first? Change "Small card" in the overlay's "…" menu.
+- **Less on the small card**: the green count of friends you can join is gone from it (it's still on the Friends tab), and friends are only checked while the overlay is open.
+- **A calmer overlay**: the Server tab no longer repeats your account and game, hints only show the first times, the "…" menu is shorter, and the text on blue buttons is easier to read.
+- **A calmer Rovex**: more accounts fit on the Accounts page (the account checkup is in its top line; Select all, Privacy & trading and communities are in the "…" button), Home and Library no longer repeat numbers, and a game's IDs are only on its Places tab.
+- **Account sessions**: no dot while an account is fine, a clear "!" when it needs a login or a check.
+- **Friends**: the star means the same everywhere: on top, and you get told when they join a game.
+- **Settings**: three launch speeds, with One by one and Turbo under Advanced, and one choice for when a starred game updates.
+- **First start**: you can skip the tutorial.
+- **Easier to read**: small grey text in the Midnight, Sakura and Forest styles, and green, amber and gold text in the light theme.
+
+### Fixed
+- **Accounts stuck like alts after turning Alt mode off** (lowest graphics, no sound): an older Rovex could keep an alt's values as your normal Roblox settings. Rovex now spots and forgets them, never leaves an alt's values for another account, and Settings › Performance › Alt mode shows what your other accounts start with, with a button to use your current Roblox settings.
+- **Alt graphics level**: other accounts no longer keep the alt's level once its window is up.
+- **A normal account sometimes started like an alt** (low FPS, lowest graphics, muted) when many accounts opened together on a busy PC: Rovex now keeps each account's Roblox settings in place until its window has really read them, and puts them back if a closing Roblox overwrites them meanwhile.
+- **Overlay buttons waiting for a second tap** now stay amber while the cursor is on them.
+
 ## A cleaner Rovex
 _0.3.0 · 2026-11-24_
 
