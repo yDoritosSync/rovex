@@ -13,6 +13,12 @@ They must always increase and are only for the updater: people never see them.
 The history from before Rovex (Orbit) is archived in docs/orbit-changelog-archive.md.
 -->
 
+## Frame rate fix
+_0.3.2 · 2026-11-28_
+
+### Fixed
+- **An account's own frame rate could drop to 2 FPS by accident**: scrolling the page with the mouse over its frame rate field (Settings › Accounts) turned the number down. Scrolling now moves the page, and an account's own frame rate is 5 FPS or more.
+
 ## Simple mode, Play all and emojis
 _0.3.1 · 2026-11-28_
 
